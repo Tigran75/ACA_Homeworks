@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task1", "Task1\Task1.csproj", "{E0973D64-7A39-4028-9F73-6933D91F8343}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task2", "Task2\Task2.csproj", "{3D92A865-9A60-4FFF-AA32-D4DBE1D58165}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task3", "Task3\Task3.csproj", "{114C9CF4-BABF-496C-8263-CD9CC7759F80}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task4", "Task4\Task4.csproj", "{E9EC2DF1-B18C-41C5-94B7-7D01716002BC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E0973D64-7A39-4028-9F73-6933D91F8343}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E0973D64-7A39-4028-9F73-6933D91F8343}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E0973D64-7A39-4028-9F73-6933D91F8343}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E0973D64-7A39-4028-9F73-6933D91F8343}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3D92A865-9A60-4FFF-AA32-D4DBE1D58165}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3D92A865-9A60-4FFF-AA32-D4DBE1D58165}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3D92A865-9A60-4FFF-AA32-D4DBE1D58165}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3D92A865-9A60-4FFF-AA32-D4DBE1D58165}.Release|Any CPU.Build.0 = Release|Any CPU
+		{114C9CF4-BABF-496C-8263-CD9CC7759F80}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{114C9CF4-BABF-496C-8263-CD9CC7759F80}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{114C9CF4-BABF-496C-8263-CD9CC7759F80}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{114C9CF4-BABF-496C-8263-CD9CC7759F80}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E9EC2DF1-B18C-41C5-94B7-7D01716002BC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E9EC2DF1-B18C-41C5-94B7-7D01716002BC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E9EC2DF1-B18C-41C5-94B7-7D01716002BC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E9EC2DF1-B18C-41C5-94B7-7D01716002BC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
