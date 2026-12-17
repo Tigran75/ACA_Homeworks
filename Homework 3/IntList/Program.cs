@@ -1,18 +1,7 @@
 ﻿namespace IntList;
 
 class Program {
-    static void Print(IntList list) {
-        Console.Write("[");
-        for (int i = 0; i < list.Count; i++) {
-            Console.Write(list.Get(i));
-            if (i < list.Count - 1)
-                Console.Write(", ");
-        }
-        Console.Write("]");
-        Console.WriteLine(" Count = " + list.Count);
-    }
     static void Main(string[] args) {
-
         IntList list = new IntList();
         list.Add(4);
         Print(list);
@@ -39,5 +28,16 @@ class Program {
         Console.WriteLine("Element at index 0: " + list.Get(0));
         Console.WriteLine("Element at index 2: " + list.Get(2));
         
+    }
+    
+    static void Print(IntList list) {
+        Console.Write("[");
+        for (int i = 0; i < list.Count; i++) {
+            Console.Write(list.Get(i));
+            if (i < list.Count - 1)
+                Console.Write(", ");
+        }
+        Console.Write("]");
+        Console.WriteLine(" Count = " + list.Count);
     }
 }
