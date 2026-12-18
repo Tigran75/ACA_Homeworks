@@ -1,10 +1,8 @@
-﻿using System.Reflection;
-
-namespace Task4;
+﻿namespace Tasks4;
 
 class Program {
     static void Main(string[] args) {
-        //Usage for Task a
+        //Usage for Tasks a
         int[] numbers = { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 };
         string[] words = { "apple", "kiwi", "banana", "fig" };
         NumberFilter numberFilter = n => n % 2 != 0;
@@ -19,7 +17,7 @@ class Program {
         string initials = ReduceText(words, "", (acc, s) => acc + s[0]);
         string longestWord = ReduceText(words, "", (acc, s) => s.Length > acc.Length ? s : acc);
         
-        //Usage for Task b
+        //Usage for Tasks b
         TextMap slug = TextCompose(
             s => s.Trim(), 
             s => s.ToUpper(),
@@ -64,7 +62,7 @@ class Program {
         
     }
     
-    //Task a
+    //Tasks a
     static int[] Filter(int[] items, IntCheck check) {
         int count = 0;
         for (int i = 0; i < items.Length; i++) {

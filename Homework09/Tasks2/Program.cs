@@ -1,4 +1,4 @@
-﻿namespace Task2;
+﻿namespace Tasks2;
 
 class Program {
     const int MaxPerSlot = 3;
@@ -51,7 +51,7 @@ class Program {
         //int[,] arr = Transpose(flights);
     }
     
-    //Task a
+    //Tasks a
     static int GateTotal(int[,] flights, int gate) {
         int sum = 0;
         for (int column = 0; column < flights.GetLength(1); column++)
@@ -94,7 +94,7 @@ class Program {
         Console.WriteLine();
     }   
     
-    //Task c
+    //Tasks c
     static int BusiestGate(int[,] flights) {
         int max = GateTotal(flights, 0);
         int index = 0;
@@ -134,7 +134,7 @@ class Program {
         return index;
     }
     
-    //Task d
+    //Tasks d
     static string[] FullSlots(int[,] flights, string[] gates, string[] hours) {
         string[] arr = new string[flights.Length];
         int count = 0;

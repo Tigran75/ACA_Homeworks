@@ -1,4 +1,4 @@
-﻿namespace Task1;
+﻿namespace Tasks1;
 
 class Program {
     static void Main(string[] args) {
@@ -14,7 +14,7 @@ class Program {
         
     }
     
-    //Task a
+    //Tasks a
     static int Beststreak(int[] arr, out int start, out int end) {
         if (arr.Length == 0)
             throw new ArgumentException();
@@ -41,7 +41,7 @@ class Program {
         return best;
     }
     
-    //Task b
+    //Tasks b
     static void RotateRight(int[] arr, int k) {
         if (arr.Length == 0 || k < 0)
             throw new ArgumentException();

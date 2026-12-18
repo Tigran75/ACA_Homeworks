@@ -1,17 +1,15 @@
-﻿namespace Task3;
+﻿namespace Tasks3;
 
 class Program {
     static void Main(string[] args) {
-        int[][] mountain =
-        {
+        int[][] mountain = {
             new[] { 2 },
             new[] { 3, 4 },
             new[] { 6, 5, 7 },
             new[] { 4, 1, 8, 3 },
         };
         string[] students = { "Anna", "Bob", "Carl", "Dina" };
-        int[][] grades =
-        {
+        int[][] grades = {
             new[] { 90, 85, 77 },
             new[] { 60 },
             new int[0], // Carl is new, no grades yet
@@ -56,7 +54,7 @@ class Program {
         return jagged;
     }
     
-    //Task b
+    //Tasks b
     static int[][] Sums(int[][] m) {
         int[][] sums = new int[m.Length][];
         for (int row = m.Length-1; row >= 0; row--) {
